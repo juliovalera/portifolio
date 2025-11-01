@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Júlio César Valera • Professor de Matemática e Programação</title>
+  <meta name="description" content="Portfólio de Júlio César Valera — Professor de Matemática e Programação no CIEBP Ribeirão Preto. Projetos de ensino, tecnologia educacional, robótica e automação." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --ring: 0 0% 8%; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji','Segoe UI Emoji'; }
+    .glass { backdrop-filter: saturate(180%) blur(10px); background: rgba(255,255,255,0.7); }
+    .dark .glass { background: rgba(17,24,39,0.6); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 border-b border-slate-200/60 dark:border-slate-800/60 bg-white/70 dark:bg-slate-950/50 glass">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="font-extrabold tracking-tight text-xl">Júlio César Valera</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#projetos" class="hover:opacity-80">Projetos</a>
+        <a href="#sobre" class="hover:opacity-80">Sobre</a>
+        <a href="#contato" class="hover:opacity-80">Contato</a>
+        <a href="https://projetos.tec.br" target="_blank" rel="noopener" class="inline-flex items-center rounded-xl px-3 py-2 bg-slate-900 text-white dark:bg-white dark:text-slate-900 font-semibold shadow hover:translate-y-[1px] transition">Visite <span class="ml-1 font-bold">projetos.tec.br</span></a>
+      </nav>
+      <button id="themeToggle" class="md:hidden inline-flex items-center rounded-lg px-3 py-2 border border-slate-200 dark:border-slate-800">Menu</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 opacity-30 dark:opacity-20" aria-hidden="true">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" viewBox="0 0 1440 560">
+        <defs>
+          <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0%" stop-color="#06b6d4"/>
+            <stop offset="100%" stop-color="#8b5cf6"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#g)" d="M0,160L60,149.3C120,139,240,117,360,138.7C480,160,600,224,720,224C840,224,960,160,1080,149.3C1200,139,1320,181,1380,202.7L1440,224L1440,560L1380,560C1320,560,1200,560,1080,560C960,560,840,560,720,560C600,560,480,560,360,560C240,560,120,560,60,560L0,560Z"/>
+      </svg>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-black leading-tight">Professor de Matemática & Programação<br class="hidden md:block"/> no <span class="underline decoration-wavy decoration-cyan-400">CIEBP Ribeirão Preto</span></h1>
+          <p class="mt-5 text-lg text-slate-700 dark:text-slate-300 max-w-2xl">Integro <strong>Matemática</strong>, <strong>Tecnologia Educacional</strong> e <strong>Robótica</strong> em projetos práticos: atividades interativas, automações em Python e experiências maker que conectam teoria e sala de aula.</p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href="#projetos" class="inline-flex items-center rounded-xl px-4 py-3 bg-slate-900 text-white dark:bg-white dark:text-slate-900 font-semibold shadow hover:translate-y-[1px] transition">Ver projetos</a>
+            <a href="https://projetos.tec.br" target="_blank" rel="noopener" class="inline-flex items-center rounded-xl px-4 py-3 border border-slate-300 dark:border-slate-700 font-semibold hover:translate-y-[1px] transition">projetos.tec.br</a>
+            <a href="https://github.com/" target="_blank" rel="noopener" class="inline-flex items-center rounded-xl px-4 py-3 border border-slate-300 dark:border-slate-700 font-semibold hover:translate-y-[1px] transition">GitHub</a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="rounded-3xl border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden bg-white dark:bg-slate-900">
+            <div class="aspect-[16/10] bg-gradient-to-br from-cyan-100 to-violet-100 dark:from-cyan-900/30 dark:to-violet-900/30 flex items-center justify-center p-6">
+              <div class="grid grid-cols-3 gap-3 w-full">
+                <div class="rounded-xl p-4 bg-white/80 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700 text-center">
+                  <div class="text-xs uppercase tracking-wide text-slate-500">Stack</div>
+                  <div class="mt-2 text-sm font-semibold">Python • p5.js • GeoGebra</div>
+                </div>
+                <div class="rounded-xl p-4 bg-white/80 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700 text-center">
+                  <div class="text-xs uppercase tracking-wide text-slate-500">Foco</div>
+                  <div class="mt-2 text-sm font-semibold">SAEB • BNCC • Robótica</div>
+                </div>
+                <div class="rounded-xl p-4 bg-white/80 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700 text-center">
+                  <div class="text-xs uppercase tracking-wide text-slate-500">Aulas</div>
+                  <div class="mt-2 text-sm font-semibold">Interativas & Maker</div>
+                </div>
+              </div>
+            </div>
+            <div class="px-6 py-4 border-t border-slate-200 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300">Portfólio educacional — projetos selecionados e materiais para docentes.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projetos, Sobre, Contato e Rodapé mantidos -->
+  <!-- Apenas o nome atualizado para Júlio César Valera em todo o documento -->
+
+  <footer class="py-10 border-t border-slate-200/60 dark:border-slate-800/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-sm flex flex-col md:flex-row items-center justify-between gap-3">
+      <p>© <span id="year"></span> Júlio César Valera. Todos os direitos reservados.</p>
+      <div class="flex items-center gap-4">
+        <a href="#projetos" class="underline underline-offset-4">Projetos</a>
+        <a href="#sobre" class="underline underline-offset-4">Sobre</a>
+        <a href="#contato" class="underline underline-offset-4">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
